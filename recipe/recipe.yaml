@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sqlalchemy
-  version: "2.1.9"
+  version: "2.1.10"
 
 recipe:
   name: sqlalchemy
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: d700a8b2edfb26282a470333d6bc4a454c4acda4d201a3bea7b72fa76c217d28
+  sha256: fea5643722303be9cd9a9bb18924fb451046522d3a83d9b1dea118411575b182
 
 build:
   number: 0
